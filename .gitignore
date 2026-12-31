@@ -1,0 +1,31 @@
+# Build outputs & intermediates
+bin/
+obj/
+Release/
+Debug/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.log
+*.tlog
+*.lastbuildstate
+
+# Visual Studio & IDE files
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.sdf
+*.ipch
+
+# Temporary captures & caches
+vcdx11_cache/
+*.png
+*.jpg
+*.bmp
+*.tmp
